@@ -1,0 +1,79 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN">
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Интернет-магазин электроники</title>
+    <meta name="description" content="Лучшая электроника по низким ценам">
+    <meta name="keywords" content="телефоны, ноутбуки, планшеты">
+</head>
+
+<body>
+    <div class="header">
+        <h1>TechStore</h1>
+        <div class="navigation">
+            <a href="#phones">Телефоны</a>
+            <a href="#laptops">Ноутбуки</a>
+            <a href="#tablets">Планшеты</a>
+        </div>
+    </div>
+
+    <main>
+        <section id="phones">
+            <h2>Смартфоны</h2>
+            <p>Новейшие модели смартфонов 2024 года </p>
+            
+            <table border="1">
+                <tr>
+                    <th>Модель</th>
+                    <th>Цена</th>
+                    <th>Наличие</th>
+                </tr>
+                <tr>
+                    <td>iPhone 15</td>
+                    <td>89 990 ₽</td>
+                    <td>В наличии</td>
+                </tr>
+                <tr>
+                    <td>Samsung Galaxy S23</td>
+                    <td>74 990 ₽ </td>
+                    <td>Под заказ</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="laptops">
+            <h2>Ноутбуки</h2>
+            <p>Мощные ноутбуки для работы и игр</p>
+            
+            <div class="product">
+                <h3>MacBook Pro 16"</h3>
+                <p>Цена: 199 990 ₽</p>
+                <button onclick="addToCart('macbook')">В корзину</button>
+            </div>
+            <div class="product">
+                <h3>ASUS ROG Strix</h3>
+                <p>Цена: 149 990 ₽</p>
+                <button onclick="addToCart('asus')">В корзину</button>
+            </div>
+        </section>
+
+        <form action="/order" method="post">
+            <label for="name">Имя:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone">
+            
+            <input type="submit" value="Заказать">
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2024 TechStore. Все права защищены.</p>
+        <p>Адрес: Москва, ул. Техническая, 15 </p>
+    </footer>
+</body>
+</html>
